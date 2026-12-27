@@ -1,29 +1,77 @@
 body {
-  font-family: Arial, sans-serif;
-  background: #f4f4f4;
-  margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 20px;
 }
 
 .container {
-  width: 500px;
-  margin: 100px auto;
-  text-align: center;
-  background: white;
-  padding: 40px;
-  border-radius: 12px;
+    max-width: 500px;
+    margin: 100px auto;
+    text-align: center;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
-/* Intentional issue: HTML uses .primary-btn, but CSS expects .action-btn */
+h1 {
+    color: #222;
+}
+
+#message {
+    font-size: 18px;
+    margin: 25px 0;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.action-btn,
+.reset-btn {
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    color: white;
+}
+
 .action-btn {
-  background: #222;
-  color: white;
-  border: none;
-  padding: 12px 24px;
-  border-radius: 8px;
-  cursor: pointer;
-  font-size: 24px;
+    background: #222;
 }
 
-.action-btn:hover {
-  opacity: 0.8;
+.reset-btn {
+    background: #e74c3c;
+}
+
+.action-btn:hover,
+.reset-btn:hover {
+    opacity: 0.8;
+}
+
+.counter {
+    margin-top: 25px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+
+    .container {
+        margin: 50px auto;
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
 }

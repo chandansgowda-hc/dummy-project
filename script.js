@@ -1,9 +1,30 @@
 const button = document.getElementById("demoButton");
+const resetButton = document.getElementById("resetButton");
 const message = document.getElementById("message");
+const clickCount = document.getElementById("clickCount");
 
+let count = 0;
+
+// Handle button click
 button.addEventListener("click", () => {
-  // Intentional issue for the Fork + PR demo
-  // Replace this placeholder with the proper success message.
-  message.textContent =
-    "Your Pull Request fix works! This is a changed message.";
+
+    count++;
+
+    clickCount.textContent = count;
+
+    message.textContent =
+        "Your Pull Request fix works! Great job!";
+
+});
+
+// Reset counter
+resetButton.addEventListener("click", () => {
+
+    count = 0;
+
+    clickCount.textContent = count;
+
+    message.textContent =
+        "Counter reset successfully!";
+
 });
